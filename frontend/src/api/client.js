@@ -3,7 +3,7 @@ import axios from "axios";
 export const TOKEN_KEY = "estateflow_token";
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL,
+  baseURL: import.meta.env.VITE_API_URL || "/api/v1",
 });
 
 // Attach the JWT to every request when logged in.
